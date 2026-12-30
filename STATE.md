@@ -1,5 +1,5 @@
 # Project state
-Last updated: 2026-12-30, Claude (built from README, git history and journal, not from past chats)
+Last updated: 2026-12-30, Claude (from README and git log only: no past chats were found for this project)
 
 ## What it is
 Python script that batch converts .gpx activities into .fit.gz.
